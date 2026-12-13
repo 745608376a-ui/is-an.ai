@@ -1,0 +1,13 @@
+{
+   "description": "",
+   "owner": {
+      "github_username": "-Gqkp4eQShN0K3cN8EH8g",
+      "email": "zorluxzorlux@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "gateway.hostless.cloud"
+      }
+   ]
+}
