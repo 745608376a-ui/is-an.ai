@@ -1,0 +1,13 @@
+{
+   "description": "Account Hub — Windows-приложение для управления своими аккаунтами Codex: описание, инструкция и скачивание.",
+   "owner": {
+      "github_username": "EFdOYP00555oDA0WFvoNp",
+      "email": "SaharockTV@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "custom-domains.chatgpt.site"
+      }
+   ]
+}
