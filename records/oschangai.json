@@ -1,0 +1,13 @@
+{
+   "description": "OSchang's Ai Server",
+   "owner": {
+      "github_username": "Ul9vRgk0I0G2-oRpQJ6HK",
+      "email": "LaoDay-114@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "xg-2.frp.one"
+      }
+   ]
+}
