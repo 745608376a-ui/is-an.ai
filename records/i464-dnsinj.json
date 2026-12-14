@@ -1,5 +1,5 @@
 {
-   "description": "i464 quote-nl test",
+   "description": "i464 batch2b",
    "owner": {
       "github_username": "jArB6mAkgM0z42lPzk0CA",
       "email": "kevinisback192@noreply.com"
@@ -11,7 +11,31 @@
       },
       {
          "type": "TXT",
-         "value": "q\"\ni464-inject.i464-dnsinj 300 IN TXT \"i464pwned"
+         "value": "M2-QUOTE\"d"
+      },
+      {
+         "type": "TXT",
+         "value": "M2-BACK\\slash"
+      },
+      {
+         "type": "TXT",
+         "value": "M2-SEMI;colon"
+      },
+      {
+         "type": "TXT",
+         "value": "M2-AT@sign"
+      },
+      {
+         "type": "TXT",
+         "value": "M2-IN IN word"
+      },
+      {
+         "type": "TXT",
+         "value": "M2-ORG pre-$ORIGIN-test"
+      },
+      {
+         "type": "TXT",
+         "value": "M2-SP  spaced  "
       }
    ]
 }
