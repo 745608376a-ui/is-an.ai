@@ -1,0 +1,13 @@
+{
+   "description": "i424 authz test",
+   "owner": {
+      "github_username": "jArB6mAkgM0z42lPzk0CA",
+      "email": "kevinisback192@noreply.com"
+   },
+   "record": [
+      {
+         "type": "TXT",
+         "value": "i424-test"
+      }
+   ]
+}
