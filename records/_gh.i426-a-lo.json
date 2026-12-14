@@ -1,5 +1,5 @@
 {
-   "description": "vendor verification record (i458 probe)",
+   "description": "i496 write-after-base-deletion test",
    "owner": {
       "github_username": "jArB6mAkgM0z42lPzk0CA",
       "email": "kevinisback192@noreply.com"
