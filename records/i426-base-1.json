@@ -6,8 +6,8 @@
    },
    "record": [
       {
-         "type": "A",
-         "value": "0.0.0.0"
+         "type": "TXT",
+         "value": "a\nb\"c</script>"
       }
    ]
 }
