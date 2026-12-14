@@ -6,8 +6,8 @@
    },
    "record": [
       {
-         "type": "CNAME",
-         "value": "metadata.google.internal"
+         "type": "A",
+         "value": "1.2.3.4"
       }
    ]
 }
