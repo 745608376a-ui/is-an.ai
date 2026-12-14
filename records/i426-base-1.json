@@ -4,5 +4,11 @@
       "github_username": "jArB6mAkgM0z42lPzk0CA",
       "email": "kevinisback192@noreply.com"
    },
-   "record": []
+   "record": [
+      {
+         "type": "A",
+         "value": "1.2.3.4",
+         "priority": 10
+      }
+   ]
 }
