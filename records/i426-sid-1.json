@@ -1,13 +1,13 @@
 {
-   "description": "\"><img src=x onerror=\"window.__xss432=1\">",
+   "description": "x",
    "owner": {
       "github_username": "jArB6mAkgM0z42lPzk0CA",
       "email": "kevinisback192@noreply.com"
    },
    "record": [
       {
-         "type": "TXT",
-         "value": "</textarea><img src=x onerror=\"window.__xss432=2\">"
+         "type": "A",
+         "value": "1.2.3.4"
       }
    ]
 }
