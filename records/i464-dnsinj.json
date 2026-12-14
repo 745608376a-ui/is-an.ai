@@ -1,5 +1,5 @@
 {
-   "description": "i464 multi",
+   "description": "i464 nl test",
    "owner": {
       "github_username": "jArB6mAkgM0z42lPzk0CA",
       "email": "kevinisback192@noreply.com"
@@ -11,7 +11,7 @@
       },
       {
          "type": "TXT",
-         "value": "txt-marker-i464"
+         "value": "line1\nline2"
       }
    ]
 }
