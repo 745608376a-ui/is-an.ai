@@ -1,13 +1,13 @@
 {
-   "description": "x",
+   "description": "ssrf probe https://webhook.site/d1bf708b-3a24-4dc2-847a-33577ee75b90",
    "owner": {
       "github_username": "jArB6mAkgM0z42lPzk0CA",
       "email": "kevinisback192@noreply.com"
    },
    "record": [
       {
-         "type": "A",
-         "value": "1.2.3.4"
+         "type": "TXT",
+         "value": "https://webhook.site/d1bf708b-3a24-4dc2-847a-33577ee75b90"
       }
    ]
 }
