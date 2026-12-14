@@ -1,5 +1,5 @@
 {
-   "description": "ma-test",
+   "description": "ma2",
    "owner": {
       "github_username": "jArB6mAkgM0z42lPzk0CA",
       "email": "kevinisback192@noreply.com"
@@ -7,7 +7,7 @@
    "record": [
       {
          "type": "TXT",
-         "value": "ma"
+         "value": "ma2"
       }
    ]
 }
