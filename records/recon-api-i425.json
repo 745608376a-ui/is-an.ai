@@ -1,13 +1,8 @@
 {
-   "description": "i425 baseline v2",
+   "description": "ct-test",
    "owner": {
       "github_username": "jArB6mAkgM0z42lPzk0CA",
       "email": "kevinisback192@noreply.com"
    },
-   "record": [
-      {
-         "type": "TXT",
-         "value": "i425-base"
-      }
-   ]
+   "record": []
 }
