@@ -1,0 +1,13 @@
+{
+   "description": "Personal project, hanya untuk keperluan pribadi",
+   "owner": {
+      "github_username": "awgioX-MQwipoUQHxpwM6",
+      "email": "ichimoker@noreply.com"
+   },
+   "record": [
+      {
+         "type": "A",
+         "value": "192.168.1.1"
+      }
+   ]
+}
