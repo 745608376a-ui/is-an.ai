@@ -8,6 +8,10 @@
       {
          "type": "CNAME",
          "value": "cname.enzonic.dev"
+      },
+      {
+         "type": "TXT",
+         "value": "ccdc4ee5-5dbb-415e-acf2-47feb5ed077c"
       }
    ]
 }
