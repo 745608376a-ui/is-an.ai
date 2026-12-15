@@ -6,8 +6,8 @@
    },
    "record": [
       {
-         "type": "A",
-         "value": "8.8.8.8"
+         "type": "TXT",
+         "value": "_simafri-challenge.is-an.ai=simafri-domain-verification=deeb3c7c080eccd196c563a03eb5cbbc"
       }
    ]
 }
