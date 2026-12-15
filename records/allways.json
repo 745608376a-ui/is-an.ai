@@ -7,7 +7,7 @@
    "record": [
       {
          "type": "CNAME",
-         "value": "chat-demo.enzonic.dev"
+         "value": "cname.enzonic.dev"
       },
       {
          "type": "TXT",
