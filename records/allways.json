@@ -11,7 +11,7 @@
       },
       {
          "type": "CNAME",
-         "value": "f5c7afaa.sites.enzonic.dev"
+         "value": "cname.enzonic.dev"
       }
    ]
 }
